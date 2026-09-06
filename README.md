@@ -252,8 +252,8 @@ Possible future extensions include:
 tsmc-stock-prediction/
 │
 ├── data/
-│   ├── raw/                # Original datasets
-│   └── processed/          # Cleaned and engineered datasets
+│   ├── raw/                         # Original datasets
+│   └── processed/                   # Cleaned and engineered datasets
 │
 ├── notebooks/
 │   ├── 01_data_collection.ipynb
@@ -266,14 +266,16 @@ tsmc-stock-prediction/
 │   ├── 08_market_features.ipynb
 │   ├── 09_model_comparison.ipynb
 │   └── 10_feature_importance_shap.ipynb
-│   
 │
-├── figures/                # Model evaluation and interpretation figures
+├── figures/                         # Model evaluation and interpretation figures
 │
-├── README.md
+├── project_proposal.md              # Initial project objective and methodology
 │
-└── requirements.txt
+├── README.md                        # Project overview and key findings
+│
+└── requirements.txt                 # Python dependencies
 ```
+
 
 ---
 
